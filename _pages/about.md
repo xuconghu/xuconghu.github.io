@@ -96,6 +96,17 @@ redirect_from:
         <div class="tags">[<a class="tag" href="{{ "/info/IJHCI/How%20Can%20We%20Make%20Robots%20Intelligible%20Building%20Perception-Behavior%20Causal%20Links%20for%20User-Centered%20Explainability.pdf" | relative_url }}">Paper</a>]</div>
       </div>
     </div>
+    <div class="pub">
+      <div class="pub-left">
+        <img class="pub-cover" src="{{ "/info/aerospace_perspective/perspective_taking_space.png" | relative_url }}" alt="Perspective Taking of a Person in Space cover" />
+        <div class="pub-badge">2026</div>
+      </div>
+      <div class="pub-right">
+        <div class="title">Perspective Taking of a Person in Space</div>
+        <div class="authors">Xu, J., <strong>Hu, X.</strong>, Shen, M., & Zhou, J.</div>
+        <div class="publish">Aerospace Medicine and Human Performance. In press.</div>
+      </div>
+    </div>
     <div class="pub pub--wide-cover">
       <div class="pub-left">
         <div class="pub-cover pub-cover-cycle" role="img" aria-label="Cognition cover" style="--cycle-1: url('{{ "/info/cognition/cognition_1.GIF" | relative_url }}'); --cycle-2: url('{{ "/info/cognition/cognition_2.GIF" | relative_url }}'); --cycle-3: url('{{ "/info/cognition/cognition_3.GIF" | relative_url }}');"></div>
@@ -343,6 +354,16 @@ redirect_from:
   </thead>
   <tbody>
     <tr>
+      <td>2025-2026</td>
+      <td><strong><a href="https://mp.weixin.qq.com/s/VoyNL18DALkqtaX2r-rl8Q" target="_blank" rel="noopener">National Scholarship</a></strong></td>
+      <td>National (Top 1 student in college)</td>
+    </tr>
+    <tr>
+      <td>2025-2026</td>
+      <td><strong>First Prize, Outstanding Research Achievement Award in Humanities and Social Sciences</strong></td>
+      <td>University (Top 3%)</td>
+    </tr>
+    <tr>
       <td>2024-2025</td>
       <td><strong>National Scholarship</strong></td>
       <td>National (Top 1 student in college)</td>
@@ -392,6 +413,10 @@ redirect_from:
     </button>
   </div>
   <ul class="news-list">
+    <li class="news-item">
+      <span class="news-date">2026.12</span>
+      <span class="news-text">🏆 Awarded the <a href="https://mp.weixin.qq.com/s/VoyNL18DALkqtaX2r-rl8Q" target="_blank" rel="noopener"><strong>National Scholarship</strong></a> (2025-2026) for the second consecutive year and received <strong>First Prize in the Outstanding Research Achievement Award in Humanities and Social Sciences</strong> (Top 3%)!</span>
+    </li>
     <li class="news-item">
       <span class="news-date">2026.07</span>
       <span class="news-text">🎉🎉🎉 Our work "Someone May Sit There: Social Affordances Shape Visual Perspective-Taking" has been accepted for poster presentation at the <em>67th Annual Meeting of the Psychonomic Society</em>. See you in San Diego in November!</span>

@@ -133,5 +133,5 @@ author_profile: true
 - Software Design: Photoshop, Figma, Unity, Blender
 
 **Languages**
-- English: GRE (159+169+4.0), IELTS (7.0)
+- English: GRE (159+169+4.0), IELTS (8.0)
 - Chinese: Native

@@ -34,6 +34,17 @@ author_profile: true
         <div class="tags">[<a class="tag" href="{{ "/info/IJHCI/How%20Can%20We%20Make%20Robots%20Intelligible%20Building%20Perception-Behavior%20Causal%20Links%20for%20User-Centered%20Explainability.pdf" | relative_url }}">Paper</a>]</div>
       </div>
     </div>
+    <div class="pub">
+      <div class="pub-left">
+        <img class="pub-cover" src="{{ "/info/aerospace_perspective/perspective_taking_space.png" | relative_url }}" alt="Perspective Taking of a Person in Space cover" />
+        <div class="pub-badge">2026</div>
+      </div>
+      <div class="pub-right">
+        <div class="title">Perspective Taking of a Person in Space</div>
+        <div class="authors">Xu, J., <strong>Hu, X.</strong>, Shen, M., & Zhou, J.</div>
+        <div class="publish">Aerospace Medicine and Human Performance. In press.</div>
+      </div>
+    </div>
     <div class="pub pub--wide-cover">
       <div class="pub-left">
         <div class="pub-cover pub-cover-cycle" role="img" aria-label="Cognition cover" style="--cycle-1: url('{{ "/info/cognition/cognition_1.GIF" | relative_url }}'); --cycle-2: url('{{ "/info/cognition/cognition_2.GIF" | relative_url }}'); --cycle-3: url('{{ "/info/cognition/cognition_3.GIF" | relative_url }}');"></div>
