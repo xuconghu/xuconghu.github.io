@@ -67,7 +67,12 @@ author_profile: true
     </div>
     <div class="pub pub--wide-cover">
       <div class="pub-left">
-        <div class="pub-cover pub-cover-cycle" role="img" aria-label="Cognition cover" style="--cycle-1: url('{{ "/info/cognition/cognition_1.GIF" | relative_url }}'); --cycle-2: url('{{ "/info/cognition/cognition_2.GIF" | relative_url }}'); --cycle-3: url('{{ "/info/cognition/cognition_3.GIF" | relative_url }}');"></div>
+        <div class="pub-cover publication-crossfade" style="position: relative; height: 140px; overflow: hidden;">
+          <img src="{{ "/info/publication_covers/r2d2-v1.png" | relative_url }}" alt="R2-D2 gaze and reach conceptual cover" />
+          <div class="publication-figure" style="position: absolute; inset: 0; width: 100%; height: 100%;">
+            <div class="pub-cover pub-cover-cycle" role="img" aria-label="Original R2-D2 paper figures" style="margin: 0; width: 100%; height: 100%; --cycle-1: url('{{ "/info/cognition/cognition_1.GIF" | relative_url }}'); --cycle-2: url('{{ "/info/cognition/cognition_2.GIF" | relative_url }}'); --cycle-3: url('{{ "/info/cognition/cognition_3.GIF" | relative_url }}');"></div>
+          </div>
+        </div>
         <div class="pub-badge">2025</div>
       </div>
       <div class="pub-right">

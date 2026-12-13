@@ -69,3 +69,18 @@ Moved “Seeing through Janus' Eyes” from Under Review to Journal Articles on 
 - Added a separately versioned publication-visuals.css link with explicit overlay sizing and opacity animation, plus fixed-height clipped containers in both page sources to prevent overflow if styles arrive late.
 - Changed portrait object-position from 68% 50% to 50% 0% to preserve the forehead within the circular crop; the circle itself is not moved.
 - Local browser rendering remains unavailable; only source checks and live asset retrieval are verified. Do not claim screenshot-based verification.
+
+### Local-only R2-D2 paper concept preview
+
+- User requested a matching cover for the 2025 Cognition gaze-and-reach paper, previewed locally before any publication.
+- An initial character-based generation was rejected by the image tool. User agreed to continue with an original blue-and-white research robot, not a movie-character replica.
+- Built-in image generation produced a conceptual shared-gaze/reaching scene. Added the PNG, card, and full-size image to the local HTML preview only; no production page references changed and no push performed.
+- Prompt: original white/blue wheeled research robot with pivoting camera head and utility arm, human observer, both gaze fields and the reach converging on an amber sphere, ivory/teal academic editorial aesthetic, no text or logos.
+
+### Publish user-supplied R2-D2 cover
+
+- User supplied a preferred R2-D2 image and explicitly approved website publication with the original figure cycle retained.
+- Copied that exact PNG to info/publication_covers/r2d2-v1.png; matching source/destination SHA-256 verified.
+- Both homepage and Publications now crossfade the chosen cover with a nested, unchanged three-GIF paper-figure cycle. Nested animation avoids replacing the original cycle with the opacity animation.
+- Kept fixed-height clipped containers and versioned stylesheet loading from the cover-layout fix. Reduced-motion mode disables both outer and inner animation.
+- Validation: source checks, existing GIF and new PNG existence, matching page markup, and git diff whitespace checks; no local Jekyll/browser rendering available.

@@ -29,4 +29,5 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .publication-crossfade > .publication-figure { animation: none; }
+  .publication-crossfade .pub-cover-cycle { animation: none; }
 }
