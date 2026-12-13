@@ -6,12 +6,14 @@
 
 <div itemscope itemtype="http://schema.org/Person">
 
-  <div class="author__avatar">
+  <div class="author__avatar{% if author.avatar == 'profile-2026.png' %} author__avatar--portrait{% endif %}">
+    {% if author.avatar == 'profile-2026.png' %}<div class="portrait-crop">{% endif %}
     {% if author.avatar contains "://" %}
     	<img src="{{ author.avatar }}" alt="{{ author.name }}"  fetchpriority="high" />
     {% else %}
     	<img src="{{ author.avatar | prepend: "/images/" | prepend: base_path }}" class="author__avatar" alt="{{ author.name }}"  fetchpriority="high" />
     {% endif %}
+    {% if author.avatar == 'profile-2026.png' %}</div>{% endif %}
   </div>
 
   <div class="author__content">

@@ -84,3 +84,10 @@ Moved “Seeing through Janus' Eyes” from Under Review to Journal Articles on 
 - Both homepage and Publications now crossfade the chosen cover with a nested, unchanged three-GIF paper-figure cycle. Nested animation avoids replacing the original cycle with the opacity animation.
 - Kept fixed-height clipped containers and versioned stylesheet loading from the cover-layout fix. Reduced-motion mode disables both outer and inner animation.
 - Validation: source checks, existing GIF and new PNG existence, matching page markup, and git diff whitespace checks; no local Jekyll/browser rendering available.
+
+### Portrait blue edge and horizontal centering
+
+- User reported the source's blue selection border still visible and the face off-center.
+- Added a portrait-specific circular clipping wrapper, a modest 1.10 image scale and 3% rightward translation. Top-anchored framing preserves forehead room; photo pixels are unchanged, no AI facial editing performed.
+- Updated the dedicated CSS cache version. Other avatar sources retain their existing layout.
+- Source/whitespace checks performed; actual browser rendering still requires confirmation after deployment.
