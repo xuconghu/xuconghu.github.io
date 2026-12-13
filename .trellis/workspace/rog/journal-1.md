@@ -54,3 +54,11 @@ Moved “Seeing through Janus' Eyes” from Under Review to Journal Articles on 
 - Push the verified Janus acceptance, News, and compact CV content updates now.
 - Keep preview PNGs and HTML local; no production page references these assets yet.
 - Do not archive this task: avatar replacement and animated covers still need implementation and verification.
+
+### Follow-up: publish approved visual assets
+
+- User clarified that covers and avatar must be published too, and requested Janus immediately above the Space article.
+- Integrated Cognition v3, timing-focused IJHCI v2, and Janus v2 on both public publication pages; moved Janus immediately above Space.
+- Changed the avatar to the supplied repository-local PNG; preserved the original image. Circular website clipping provides the visible portrait crop without modifying source pixels.
+- Implemented smooth 10-second CSS crossfades between approved artwork and original paper figures instead of generating GIFs. This preserves figure clarity and supports reduced-motion preferences; original assets remain unchanged.
+- Verified matching references and ordering on both pages, local asset existence, and `git diff --check`. Bundler remains unavailable, so no local Jekyll build was claimed.

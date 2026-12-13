@@ -74,7 +74,10 @@ redirect_from:
   <div class="pub-list">
     <div class="pub pub--wide-cover" id="cognition-2026">
       <div class="pub-left">
-        <img class="pub-cover" src="{{ "/info/Under_Review/I%27ll%20Believe%20It%20Unless.svg" | relative_url }}" alt="I'll Believe It Unless cover" />
+        <div class="pub-cover publication-crossfade">
+          <img src="{{ "/info/publication_covers/cognition-v3.png" | relative_url }}" alt="I'll Believe It Unless cover" />
+          <img class="publication-figure" src="{{ "/info/Under_Review/I%27ll%20Believe%20It%20Unless.svg" | relative_url }}" alt="Original paper figure" />
+        </div>
         <div class="pub-badge">2026</div>
       </div>
       <div class="pub-right">
@@ -86,7 +89,10 @@ redirect_from:
     </div>
     <div class="pub">
       <div class="pub-left">
-        <img class="pub-cover" src="{{ "/info/Under_Review/Causal%20Relationship%20Between%20Robot.png" | relative_url }}" alt="Robot Explainability cover" />
+        <div class="pub-cover publication-crossfade">
+          <img src="{{ "/info/publication_covers/ijhci-v2.png" | relative_url }}" alt="Robot Explainability cover" />
+          <img class="publication-figure" src="{{ "/info/Under_Review/Causal%20Relationship%20Between%20Robot.png" | relative_url }}" alt="Original paper figure" />
+        </div>
         <div class="pub-badge">2026</div>
       </div>
       <div class="pub-right">
@@ -98,6 +104,20 @@ redirect_from:
     </div>
     <div class="pub">
       <div class="pub-left">
+        <div class="pub-cover publication-crossfade">
+          <img src="{{ "/info/publication_covers/janus-v2.png" | relative_url }}" alt="Seeing through Janus' Eyes cover" />
+          <img class="publication-figure" src="{{ "/info/Under_Review/Seeing%20through%20Janus%27%20Eyes.jpg" | relative_url }}" alt="Original paper figure" />
+        </div>
+        <div class="pub-badge">2025</div>
+      </div>
+      <div class="pub-right">
+        <div class="title">Seeing through Janus' Eyes: How Humans Spontaneously Adopt Multiple Perspectives of Robot Avatars</div>
+        <div class="authors"><strong>Hu, X.</strong>, Xu, H., Chen, H., Shen, M., & Zhou, J.</div>
+        <div class="publish">International Journal of Social Robotics. In press.</div>
+      </div>
+    </div>
+    <div class="pub">
+      <div class="pub-left">
         <img class="pub-cover" src="{{ "/info/aerospace_perspective/perspective_taking_space.png" | relative_url }}" alt="Perspective Taking of a Person in Space cover" />
         <div class="pub-badge">2026</div>
       </div>
@@ -105,17 +125,6 @@ redirect_from:
         <div class="title">Perspective Taking of a Person in Space</div>
         <div class="authors">Xu, J., <strong>Hu, X.</strong>, Shen, M., & Zhou, J.</div>
         <div class="publish">Aerospace Medicine and Human Performance. In press.</div>
-      </div>
-    </div>
-    <div class="pub">
-      <div class="pub-left">
-        <img class="pub-cover" src="{{ "/info/Under_Review/Seeing%20through%20Janus%27%20Eyes.jpg" | relative_url }}" alt="Seeing through Janus' Eyes cover" />
-        <div class="pub-badge">2025</div>
-      </div>
-      <div class="pub-right">
-        <div class="title">Seeing through Janus' Eyes: How Humans Spontaneously Adopt Multiple Perspectives of Robot Avatars</div>
-        <div class="authors"><strong>Hu, X.</strong>, Xu, H., Chen, H., Shen, M., & Zhou, J.</div>
-        <div class="publish">International Journal of Social Robotics. In press.</div>
       </div>
     </div>
     <div class="pub pub--wide-cover">
