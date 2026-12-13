@@ -41,11 +41,13 @@ B.S. in Psychology | Sep. 2020 - Jun. 2024
 
 2. Xu, J., **Hu, X.**, Shen, M., & Zhou, J. (2026). Perspective Taking of a Person in Space. *Aerospace Medicine and Human Performance*. In press.
 
-3. **Hu, X.**, Xu, H., Chen, H., Shen, M., & Zhou, J. (2025). Good to see you R2-D2: Inducing spontaneous perspective-taking towards non-human agents through human-like gaze and reach. *Cognition*, 259, 106101.
+3. **Hu, X.**, Xu, H., Chen, H., Shen, M., & Zhou, J. (2025). Seeing through Janus' Eyes: How Humans Spontaneously Adopt Multiple Perspectives of Robot Avatars. *International Journal of Social Robotics*. In press.
 
-4. Zhao, Y., **Hu, X.**, Zhou, J., Shen, M., & Xu, H. (2025). Enhancement of joint flanker effect in intergroup competition. *PsyCh Journal*, 14(1), 94–102.
+4. **Hu, X.**, Xu, H., Chen, H., Shen, M., & Zhou, J. (2025). Good to see you R2-D2: Inducing spontaneous perspective-taking towards non-human agents through human-like gaze and reach. *Cognition*, 259, 106101.
 
-5. **Hu, X.**, & Tong, S. (2023). Effects of robot animacy and emotional expressions on perspective-taking abilities. *Behavioral Sciences*, 13(9), 728.
+5. Zhao, Y., **Hu, X.**, Zhou, J., Shen, M., & Xu, H. (2025). Enhancement of joint flanker effect in intergroup competition. *PsyCh Journal*, 14(1), 94–102.
+
+6. **Hu, X.**, & Tong, S. (2023). Effects of robot animacy and emotional expressions on perspective-taking abilities. *Behavioral Sciences*, 13(9), 728.
 
 ---
 

@@ -45,6 +45,17 @@ author_profile: true
         <div class="publish">Aerospace Medicine and Human Performance. In press.</div>
       </div>
     </div>
+    <div class="pub">
+      <div class="pub-left">
+        <img class="pub-cover" src="{{ "/info/Under_Review/Seeing%20through%20Janus%27%20Eyes.jpg" | relative_url }}" alt="Seeing through Janus' Eyes cover" />
+        <div class="pub-badge">2025</div>
+      </div>
+      <div class="pub-right">
+        <div class="title">Seeing through Janus' Eyes: How Humans Spontaneously Adopt Multiple Perspectives of Robot Avatars</div>
+        <div class="authors"><strong>Hu, X.</strong>, Xu, H., Chen, H., Shen, M., & Zhou, J.</div>
+        <div class="publish">International Journal of Social Robotics. In press.</div>
+      </div>
+    </div>
     <div class="pub pub--wide-cover">
       <div class="pub-left">
         <div class="pub-cover pub-cover-cycle" role="img" aria-label="Cognition cover" style="--cycle-1: url('{{ "/info/cognition/cognition_1.GIF" | relative_url }}'); --cycle-2: url('{{ "/info/cognition/cognition_2.GIF" | relative_url }}'); --cycle-3: url('{{ "/info/cognition/cognition_3.GIF" | relative_url }}');"></div>
@@ -191,17 +202,6 @@ author_profile: true
         <div class="authors">Hu, Q., Fei, X., Li, Z., <strong>Hu, X.</strong>, Zhang, M., Shen, M., & Zhou, J.</div>
         <div class="publish">Under review</div>
         <div class="tags">[<a class="tag" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7312181" target="_blank" rel="noopener">SSRN</a>]</div>
-      </div>
-    </div>
-    <div class="pub">
-      <div class="pub-left">
-        <img class="pub-cover" src="{{ "/info/Under_Review/Seeing%20through%20Janus%27%20Eyes.jpg" | relative_url }}" alt="Seeing through Janus' Eyes cover" />
-        <div class="pub-badge">2025</div>
-      </div>
-      <div class="pub-right">
-        <div class="title">Seeing through Janus' Eyes: How Humans Spontaneously Adopt Multiple Perspectives of Robot Avatars</div>
-        <div class="authors"><strong>Hu, X.</strong>, Xu, H., Chen, H., Shen, M., & Zhou, J.</div>
-        <div class="publish">Under review</div>
       </div>
     </div>
   </div>

@@ -107,6 +107,17 @@ redirect_from:
         <div class="publish">Aerospace Medicine and Human Performance. In press.</div>
       </div>
     </div>
+    <div class="pub">
+      <div class="pub-left">
+        <img class="pub-cover" src="{{ "/info/Under_Review/Seeing%20through%20Janus%27%20Eyes.jpg" | relative_url }}" alt="Seeing through Janus' Eyes cover" />
+        <div class="pub-badge">2025</div>
+      </div>
+      <div class="pub-right">
+        <div class="title">Seeing through Janus' Eyes: How Humans Spontaneously Adopt Multiple Perspectives of Robot Avatars</div>
+        <div class="authors"><strong>Hu, X.</strong>, Xu, H., Chen, H., Shen, M., & Zhou, J.</div>
+        <div class="publish">International Journal of Social Robotics. In press.</div>
+      </div>
+    </div>
     <div class="pub pub--wide-cover">
       <div class="pub-left">
         <div class="pub-cover pub-cover-cycle" role="img" aria-label="Cognition cover" style="--cycle-1: url('{{ "/info/cognition/cognition_1.GIF" | relative_url }}'); --cycle-2: url('{{ "/info/cognition/cognition_2.GIF" | relative_url }}'); --cycle-3: url('{{ "/info/cognition/cognition_3.GIF" | relative_url }}');"></div>
@@ -268,17 +279,6 @@ redirect_from:
         <div class="tags">[<a class="tag" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7312181" target="_blank" rel="noopener">SSRN</a>]</div>
       </div>
     </div>
-    <div class="pub">
-      <div class="pub-left">
-        <img class="pub-cover" src="{{ "/info/Under_Review/Seeing%20through%20Janus%27%20Eyes.jpg" | relative_url }}" alt="Seeing through Janus' Eyes cover" />
-        <div class="pub-badge">2025</div>
-      </div>
-      <div class="pub-right">
-        <div class="title">Seeing through Janus' Eyes: How Humans Spontaneously Adopt Multiple Perspectives of Robot Avatars</div>
-        <div class="authors"><strong>Hu, X.</strong>, et al.</div>
-        <div class="publish">Under review</div>
-      </div>
-    </div>
   </div>
 </div>
 
@@ -413,6 +413,10 @@ redirect_from:
     </button>
   </div>
   <ul class="news-list">
+    <li class="news-item">
+      <span class="news-date">2026.12</span>
+      <span class="news-text">🎉🎉🎉 Our paper "Seeing through Janus' Eyes: How Humans Spontaneously Adopt Multiple Perspectives of Robot Avatars" has been accepted by the <em>International Journal of Social Robotics</em> and is now in press.</span>
+    </li>
     <li class="news-item">
       <span class="news-date">2026.12</span>
       <span class="news-text">🏆 Awarded the <a href="https://mp.weixin.qq.com/s/VoyNL18DALkqtaX2r-rl8Q" target="_blank" rel="noopener"><strong>National Scholarship</strong></a> (2025-2026) for the second consecutive year and received <strong>First Prize in the Outstanding Research Achievement Award in Humanities and Social Sciences</strong> (Top 3%)!</span>
