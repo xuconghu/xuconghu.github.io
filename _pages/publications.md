@@ -12,7 +12,7 @@ author_profile: true
   <div class="pub-list">
     <div class="pub pub--wide-cover" id="cognition-2026">
       <div class="pub-left">
-        <div class="pub-cover publication-crossfade">
+        <div class="pub-cover publication-crossfade" style="position: relative; height: 140px; overflow: hidden;">
           <img src="{{ "/info/publication_covers/cognition-v3.png" | relative_url }}" alt="I'll Believe It Unless cover" />
           <img class="publication-figure" src="{{ "/info/Under_Review/I%27ll%20Believe%20It%20Unless.svg" | relative_url }}" alt="Original paper figure" />
         </div>
@@ -27,7 +27,7 @@ author_profile: true
     </div>
     <div class="pub">
       <div class="pub-left">
-        <div class="pub-cover publication-crossfade">
+        <div class="pub-cover publication-crossfade" style="position: relative; height: 140px; overflow: hidden;">
           <img src="{{ "/info/publication_covers/ijhci-v2.png" | relative_url }}" alt="Robot Explainability cover" />
           <img class="publication-figure" src="{{ "/info/Under_Review/Causal%20Relationship%20Between%20Robot.png" | relative_url }}" alt="Original paper figure" />
         </div>
@@ -42,7 +42,7 @@ author_profile: true
     </div>
     <div class="pub">
       <div class="pub-left">
-        <div class="pub-cover publication-crossfade">
+        <div class="pub-cover publication-crossfade" style="position: relative; height: 140px; overflow: hidden;">
           <img src="{{ "/info/publication_covers/janus-v2.png" | relative_url }}" alt="Seeing through Janus' Eyes cover" />
           <img class="publication-figure" src="{{ "/info/Under_Review/Seeing%20through%20Janus%27%20Eyes.jpg" | relative_url }}" alt="Original paper figure" />
         </div>

@@ -1,0 +1,32 @@
+/* Versioned separately so new cover markup cannot reuse an old cached stylesheet. */
+.publication-crossfade {
+  position: relative;
+  width: 250px;
+  height: 140px;
+  overflow: hidden;
+}
+.publication-crossfade > img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  margin: 0;
+  object-fit: contain;
+  background: #fff;
+}
+.publication-crossfade > .publication-figure {
+  opacity: 0;
+  animation: publication-visual-fade 10s ease-in-out infinite;
+}
+@keyframes publication-visual-fade {
+  0%, 35%, 100% { opacity: 0; }
+  45%, 85% { opacity: 1; }
+}
+.author__avatar img {
+  object-position: 50% 0%;
+}
+@media (prefers-reduced-motion: reduce) {
+  .publication-crossfade > .publication-figure { animation: none; }
+}

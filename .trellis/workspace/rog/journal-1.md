@@ -62,3 +62,10 @@ Moved “Seeing through Janus' Eyes” from Under Review to Journal Articles on 
 - Changed the avatar to the supplied repository-local PNG; preserved the original image. Circular website clipping provides the visible portrait crop without modifying source pixels.
 - Implemented smooth 10-second CSS crossfades between approved artwork and original paper figures instead of generating GIFs. This preserves figure clarity and supports reduced-motion preferences; original assets remain unchanged.
 - Verified matching references and ordering on both pages, local asset existence, and `git diff --check`. Bundler remains unavailable, so no local Jekyll build was claimed.
+
+### Follow-up: cover stacking and portrait framing
+
+- User screenshot showed the new images stacked rather than overlaid, consistent with missing or stale animation styling. The fetched live main CSS already contained the animation rules, so browser-cache skew is suspected, not proven.
+- Added a separately versioned publication-visuals.css link with explicit overlay sizing and opacity animation, plus fixed-height clipped containers in both page sources to prevent overflow if styles arrive late.
+- Changed portrait object-position from 68% 50% to 50% 0% to preserve the forehead within the circular crop; the circle itself is not moved.
+- Local browser rendering remains unavailable; only source checks and live asset retrieval are verified. Do not claim screenshot-based verification.
